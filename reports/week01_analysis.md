@@ -29,7 +29,7 @@ The following ETFs are analyzed:
 | SPY | SPDR S&P 500 ETF Trust | S&P 500 Index |
 | QQQ | Invesco QQQ Trust | Nasdaq-100 Index |
 
-The intended analysis period is January 1, 2020, through December 31, 2025, subject to confirmation against the Python configuration.
+The analysis uses historical daily observations from January 1, 2020, to December 31, 2025, subject to available trading days.
 
 Dividend- and split-adjusted daily closing prices are used to approximate historical total returns.
 
