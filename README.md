@@ -25,6 +25,14 @@ An end-to-end quantitative trading research project.
 - Generate a SPY indicator chart at `reports/week02_indicators.png`
 - Run the analysis from the repository root with `python -m src.quantlab.week2_analysis`
 
+## Week 3
+
+- Analyze SPY and QQQ daily return distributions, correlation, and autocorrelation
+- Run Augmented Dickey-Fuller tests on log prices and log returns, plus illustrative mean-return t-tests
+- Save descriptive statistics, correlation, autocorrelation, and ADF results under `reports/`
+- Generate the four-panel statistical visualization at `reports/week03_statistics.png`
+- Run the analysis from the repository root with `python -m src.quantlab.week3_analysis`
+
 ## Disclaimer
 
 Educational and research purposes only.
